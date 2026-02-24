@@ -17,5 +17,6 @@ buildscript {
         classpath("org.jetbrains.kotlin:kotlin-gradle-plugin")
     }
 }
+//   Use the WSL wrapper ONLY on Windows because hermes-compiler doesn't ship a Windows binary.
 
 apply plugin: "com.facebook.react.rootproject"
